@@ -1,0 +1,6 @@
+{
+  "name": "ChurnSight ML",
+  "description": "Customer Churn Prediction and Analysis System using Machine Learning on the IBM Telco dataset, with live model training, interactive prediction, analytics, and a downloadable Python/Streamlit internship project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
